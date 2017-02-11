@@ -1,0 +1,3 @@
+New Page
+
+#page new
